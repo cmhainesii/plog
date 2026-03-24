@@ -1,0 +1,22 @@
+[
+  {
+    "id": "f3944121-63f7-4045-8f74-e1059d7813ea",
+    "airline": "989",
+    "flight_number": "989",
+    "departure_airport": "KPHL",
+    "arrival_airport": "KBOS",
+    "cruise_altitude": 33000,
+    "air_hours": 1,
+    "fuel_lbs": 12667
+  },
+  {
+    "id": "b2faea9a-500a-4716-9998-68dcf283548b",
+    "airline": "989",
+    "flight_number": "989",
+    "departure_airport": "KPHL",
+    "arrival_airport": "KBOS",
+    "cruise_altitude": 33000,
+    "air_hours": 1,
+    "fuel_lbs": 12667
+  }
+]
